@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curious Young | Academy CS2</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="cs-cursor">
+            <div class="ch-line top"></div>
+            <div class="ch-line bottom"></div>
+            <div class="ch-line left"></div>
+            <div class="ch-line right"></div>
+            <div class="ch-dot"></div>
+    </div>
+
+    <div id="particles-js"></div>
+    <div id="cursor-glow"></div>
+    
+
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo-area">
+                <div class="logo-circle">CY</div>
+                <span>CURIOUS <span class="orange-text">YOUNG</span></span>
+            </div>
+            
+            <div class="burger" id="burger-menu-icon">
+                <span></span><span></span><span></span>
+            </div>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#roster">Состав</a></li>
+                    <li><a href="#testimonials">Отзывы</a></li>
+                    <li><a href="#apply">Вступить</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ACADEMY <span class="orange-text">CS2</span></h1>
+            <p>Мы создаем будущее киберспорта. Присоединяйся к Curious Young и начни свой путь к Pro-сцене.</p>
+            <button class="btn-main" onclick="document.getElementById('apply').scrollIntoView({behavior: 'smooth'})">Подать заявку</button>
+        </div>
+    </section>
+
+    <section id="about" class="container section-padding">
+        <div class="about-card">
+            <div class="about-main-content">
+                <div class="about-header">
+                    <span class="about-badge">Организация</span>
+                    <h2>ПОЧЕМУ <span class="orange-text">МЫ?</span></h2>
+                    <p>Curious Young Academy — это не просто тег, а полноценная экосистема для подготовки профессиональных кадров.</p>
+                </div>
+                
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">🎯</div>
+                        <div class="feature-text">
+                            <h4>Аналитика</h4>
+                            <p>Глубокий разбор демок и индивидуальных ошибок с тренером.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔥</div>
+                        <div class="feature-text">
+                            <h4>Пракки</h4>
+                            <p>Ежедневные игры против тир-2/3 составов со всей Европы.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-stats-aside">
+                <div class="stat-pill">
+                    <span class="stat-value">500+</span>
+                    <span class="stat-label">часов тренировок</span>
+                </div>
+                <div class="stat-pill">
+                    <span class="stat-value">2500+</span>
+                    <span class="stat-label">средний ELO</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="roster" class="container section-padding">
+        <h2 class="section-title" style="text-align: center; margin-bottom: 40px;">ОСНОВНОЙ <span class="orange-text">СОСТАВ</span></h2>
+        <div class="roster-grid">
+            <div class="player-card" onclick="openModal('Sparky', 'Entry Fragger', '1.18', '82.4', 'Агрессивный стиль игры и точная стрельба.', '')">
+                <div class="player-img-placeholder">PHOTO</div>
+                <h3>Sparky</h3>
+                <p class="orange-text">Entry</p>
+            </div>
+            <div class="player-card" onclick="openModal('V0id', 'Main AWP', '1.31', '79.2', 'Лучший снайпер академии текущего сезона.', '1.webp')">
+                <div class="player-img-placeholder"><img src="1.webp" alt=""></div>
+                <h3>V0id</h3>
+                <p class="orange-text">Sniper</p>
+            </div>
+            <div class="player-card" onclick="openModal('Nimble', 'Captain', '1.05', '71.0', 'Стратегический разум команды.', '2.webp')">
+                <div class="player-img-placeholder"><img src="2.webp" alt=""></div>
+                <h3>Nimble</h3>
+                <p class="orange-text">IGL</p>
+            </div>
+            <div class="player-card" onclick="openModal('Zeal', 'Support', '1.02', '74.5', 'Игрок, обеспечивающий успех каждого раунда.', '')">
+                <div class="player-img-placeholder">PHOTO</div>
+                <h3>Zeal</h3>
+                <p class="orange-text">Support</p>
+            </div>
+            <div class="player-card" onclick="openModal('Echo', 'Lurker', '1.10', '77.8', 'Мастер скрытных перемещений.', '')">
+                <div class="player-img-placeholder">PHOTO</div>
+                <h3>Echo</h3>
+                <p class="orange-text">Lurker</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="container section-padding">
+        <h2 class="section-title" style="text-align: center; margin-bottom: 40px;">ГОЛОС <span class="orange-text">ВЫПУСКНИКОВ</span></h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p class="quote">"Академия дала мне понимание макро-игры, которого не найти в обычном Faceit. Благодаря тренеру я поднял 400 ELO за сезон."</p>
+                <div class="author">
+                    <div class="author-info">
+                        <strong>Kira</strong>
+                        <span>Ex-Roster Player</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="quote">"Дисциплина и ежедневные пракки — это то, что отличает Curious Young. Здесь из тебя делают профессионала."</p>
+                <div class="author">
+                    <div class="author-info">
+                        <strong>Darkness</strong>
+                        <span>Academy Alumni</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners section-padding">
+        <div class="container">
+            <h3 style="text-align: center; color: #555; text-transform: uppercase; letter-spacing: 3px; font-size: 0.8rem; margin-bottom: 30px;">Наши партнеры</h3>
+            <div class="partners-logos">
+                <div class="partner-logo">LOGO 1</div>
+                <div class="partner-logo">LOGO 2</div>
+                <div class="partner-logo">LOGO 3</div>
+                <div class="partner-logo">LOGO 4</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="apply" class="apply-section">
+        <div class="container">
+            <div class="form-container">
+                <h2>СТАТЬ <span class="orange-text">ЧАСТЬЮ</span></h2>
+                <form id="academyForm">
+                    <div class="form-group"><label>Никнейм</label><input type="text" required placeholder="Ваш ник"></div>
+                    <div class="form-group"><label>TG/Discord</label><input type="text" required placeholder="Ваш контакт"></div>
+                    <div class="form-group"><label>Faceit ELO</label><input type="number" required placeholder="Например: 2500"></div>
+                    <button type="submit" class="submit-btn">ОТПРАВИТЬ АНКЕТУ</button>
+                </form>
+                <div id="formSuccess" style="display:none; text-align:center;">
+                    <h3 class="orange-text">УСПЕШНО!</h3>
+                    <p>Заявка принята.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="playerModal" class="modal">
+        <div class="modal-card">
+            <span class="close-modal" id="close-btn">&times;</span>
+            <div class="modal-content-grid">
+                <div class="modal-photo-area">
+                    <img id="m-img" src="" alt="">
+                    <div id="m-photo-text" class="photo-text">PHOTO</div>
+                </div>
+                <div class="modal-info-area">
+                    <h2 id="m-nick" class="orange-text">NICK</h2>
+                    <p id="m-role">ROLE</p>
+                    <p id="m-desc">Описание...</p>
+                    <div class="m-stats">
+                        <div class="stat"><span>Rating</span><p id="m-rating">0.0</p></div>
+                        <div class="stat"><span>ADR</span><p id="m-adr">0.0</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
